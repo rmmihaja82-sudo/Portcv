@@ -1,0 +1,48 @@
+
+body{
+    background-image: url(sary.jpg) ;
+    background-size:cover ;
+    
+}
+
+h1{
+ text-align: center;
+ text-transform: uppercase;
+ color:green ;
+ background: red;
+ margin-top: 10px;
+ margin-bottom: 0;
+
+}
+section li{
+    background:transparent;
+    text-transform:none;
+    height: 50px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+li{
+    color: aliceblue;
+    font-size: 20px;
+} 
+footer{
+    background:transparent;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60;
+    margin-top: 10;
+    margin-top: 130px;
+}  
+p{
+    color: aliceblue;
+    background: black;
+    height: 60px;
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px;
+    border-radius: 20px;
+}
